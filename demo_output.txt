@@ -1,0 +1,14 @@
+DEMO DATABASE CHECK
+Database: inventory.db
+Products after reopen:
+P101 | Notebook | stock=38
+P102 | Ball Pen | stock=100
+P103 | USB Drive 32GB | stock=14
+P104 | Scientific Calculator | stock=8
+P105 | A4 Paper Pack | stock=25
+Sales totals:
+P101 | Notebook | sold=2
+P102 | Ball Pen | sold=0
+P103 | USB Drive 32GB | sold=1
+P104 | Scientific Calculator | sold=0
+P105 | A4 Paper Pack | sold=0
